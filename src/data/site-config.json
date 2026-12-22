@@ -1,0 +1,417 @@
+{
+  "business": {
+    "fullName": "تنفيذ أعمال الدهانات والديكورات والترميم في الرياض",
+    "shortName": "مقاولات عامة الرياض",
+    "specialty": "مقاولات عامة في الرياض",
+    "description": "تنفيذ المقاولات العامة لكل أحياء الرياض وتنفيذ الدهانات الداخلية والخارجية والأبواب وإيبوكسي الأرضيات وتركيب ديكورات بكل أنواعها حسب الطلب للشاشات وغرف النوم والمداخل والمجالس وتركيب بديل رخام وبديل خشب وبديل شيبورد وترميم وتشطيب وتنفيذ أعمال جبس بورد جدران وسقف وشاشات وقواطع، فريق عمل محترف وأسعار منافسة وعمل متقن مضمون.",
+    "city": "الرياض",
+    "neighborhoodsText": "كل الرياض وأحياء شمال الرياض",
+    "neighborhoodsList": [
+      "أحياء شمال الرياض",
+      "حي النرجس",
+      "حي الياسمين",
+      "حي الملقا",
+      "حي حطين",
+      "حي العارض",
+      "حي القيروان",
+      "حي الصحافة",
+      "حي النخيل",
+      "حي العليا",
+      "حي الندى",
+      "حي الربيع",
+      "كافة أحياء الرياض"
+    ],
+    "freeInspection": true,
+    "freeInspectionText": "معاينة مجانية في الموقع داخل الرياض",
+    "warranty": "ضمان تنفيذ وتركيب",
+    "features": [
+      {
+        "title": "أسعار منافسة",
+        "description": "تسعير واضح ومناسب لمختلف المساحات مع مرونة في خيارات المواد والتشطيب."
+      },
+      {
+        "title": "جودة مواد عالية",
+        "description": "استخدام خامات دهانات وديكورات وعوازل وإيبوكسي عالية الاعتمادية."
+      },
+      {
+        "title": "المحافظة على نظافة المكان",
+        "description": "تغطية الأرضيات والأثاث قبل البدء وتنظيف موقع العمل بعد التسليم."
+      },
+      {
+        "title": "فريق عمل محترف",
+        "description": "معلمون وفنيون متخصصون في الدهان والديكور والجبس بورد والترميم."
+      },
+      {
+        "title": "خبرة طويلة في التنفيذ",
+        "description": "ممارسة عملية واسعة في مشاريع الفلل والشقق والمجالس والمداخل بالرياض."
+      },
+      {
+        "title": "إنجاز سريع",
+        "description": "تنفيذ منظم ومرتب يختصر وقت العمل دون الإخلال بجودة التأسيس والتشطيب."
+      },
+      {
+        "title": "دقة في المواعيد",
+        "description": "الالتزام الكامل بجدول العمل وتوقيت البدء والتسليم المتفق عليه."
+      },
+      {
+        "title": "مصداقية في التعامل",
+        "description": "وضوح تام في تفاصيل العمل والكميات والمواصفات قبل التنفيذ وحتى التسليم."
+      }
+    ]
+  },
+  "contact": {
+    "phone": "0553853125",
+    "phoneInternational": "+966553853125",
+    "whatsappNumber": "966553853125",
+    "whatsappDefaultMessage": "السلام عليكم، جيتك من قوقل لطلب خدمة "
+  },
+  "domain": "https://contracting-execution.pages.dev",
+  "assets": {
+    "logo": "logo-contracting-execution_result.webp",
+    "ogImage": "logo-contracting-execution.jpeg",
+    "homeHeroImage": "renovation-finishing (1)_result.webp",
+    "galleryHeroImage": "tv-wall-decor-5_result.webp",
+    "aboutHeroImage": "majlis-decor_result.webp",
+    "contactHeroImage": "interior-paint-14_result.webp",
+    "faqHeroImage": "gypsum-board (11)_result.webp",
+    "legalHeroImage": "exterior-paints (9)_result.webp"
+  },
+  "tracking": {
+    "conversionId": "",
+    "labels": {
+      "call": "",
+      "whatsapp": "",
+      "form_whatsapp": ""
+    },
+    "excludedPhones": [
+      "966550955223",
+      "0550955223"
+    ]
+  },
+  "developer": {
+    "name": "مؤسسة mix للمواقع والإعلانات",
+    "whatsappNumber": "966550955223",
+    "whatsappMessage": "السلام عليكم، أرغب في الاستفسار عن تصميم وتطوير موقع إلكتروني برمجي وربطه بإعلانات قوقل."
+  },
+  "theme": {
+    "paletteId": 1,
+    "pattern": "B",
+    "colors": {
+      "primary": "#1E293B",
+      "primaryDark": "#0F172A",
+      "accent": "#EA580C",
+      "accentButton": "#C2410C",
+      "accentButtonHover": "#9A3412",
+      "whatsapp": "#15803D",
+      "whatsappHover": "#166534",
+      "surface": "#F8FAFC",
+      "surfaceAlt": "#E2E8F0",
+      "text": "#0F172A",
+      "textMuted": "#475569"
+    },
+    "fontFamily": "Cairo"
+  },
+  "services": [
+    {
+      "id": "interior-painting",
+      "slug": "interior-painting",
+      "shortTitle": "دهانات داخلية وبوية",
+      "title": "تنفيذ بوية داخلية وتأسيس وصنفرة ومعجون جدران",
+      "metaTitle": "تنفيذ بوية داخلية وتأسيس وصنفرة ومعجون جدران في الرياض | مقاولات عامة الرياض",
+      "metaDescription": "تنفيذ البوية الداخلية وتأسيس الجدران والصنفرة والمعجون لجميع أحياء الرياض وشمال الرياض بجودة مواد عالية ومعاينة مجانية وضمان تنفيذ وتركيب.",
+      "heroImage": "interior-paint-14_result.webp",
+      "summary": "تأسيس احترافي للجدران والأسقف يشمل السنفرة ومعالجة الشقوق وسحب المعجون وتنفيذ الدهانات الداخلية بألوان عصرية ومواد معتمدة.",
+      "details": [
+        "صنفرة وتنظيف الجدران وإزالة الدهانات القديمة التالفة قبل التأسيس.",
+        "تنفيذ معجون الأساس وسكينة المعجون الأولى والثانية واللقطة النهائية لنعومة الجدران.",
+        "دهانات داخلية مطفي ونصف لمعة وساده وديكورية لغرف النوم والمجالس والصالات.",
+        "المحافظة على نظافة الأرضيات والأبواب والنوافذ طوال فترة التنفيذ."
+      ],
+      "images": [
+        "interior-paint-14_result.webp",
+        "interior-paint-15_result.webp",
+        "interior-paint-16_result.webp",
+        "interior-paint-11_result.webp",
+        "interior-paint-12_result.webp",
+        "interior-paint-13_result.webp",
+        "interior-paint (1)_result_result.webp",
+        "interior-paint-11_result_result.webp",
+        "interior-paint-12_result_result.webp",
+        "interior-paint-10_result_result.webp"
+      ]
+    },
+    {
+      "id": "exterior-painting",
+      "slug": "exterior-painting",
+      "shortTitle": "دهانات خارجية وبروفايل",
+      "title": "تنفيذ دهان خارجي رشة وبروفايل وحبيبات",
+      "metaTitle": "تنفيذ دهان خارجي رشة وبروفايل وحبيبات في الرياض | مقاولات عامة الرياض",
+      "metaDescription": "معلم دهانات خارجية في الرياض لتنفيذ البروفايل والرشة الأمريكية والحبيبات للواجهات والأحواش في كل أحياء الرياض وشمال الرياض بضمان تنفيذ وتركيب.",
+      "heroImage": "exterior-paints (9)_result.webp",
+      "summary": "دهان واجهات الفلل والمباني والأحواش بالبروفايل والرشة والحبيبات المقاومة لأشعة الشمس والحرارة والغبار في الرياض.",
+      "details": [
+        "معالجة التشققات واللياسة الخارجية قبل دهان الأساس والعازل.",
+        "تنفيذ دهان بروفايل خارجي بخطوط منتظمة وسماكة متوازنة.",
+        "تنفيذ الرشة الخارجية والحبيبات للواجهات والأسوار بدرجات ألوان متعددة.",
+        "التزام دقيق بمواعيد البدء والتسليم وإنجاز سريع للواجهات."
+      ],
+      "images": [
+        "exterior-paints (9)_result.webp",
+        "exterior-paints (3)_result_result.webp",
+        "exterior-paints (4)_result.webp",
+        "exterior-paints (7)_result.webp",
+        "exterior-paints (10)_result_result.webp",
+        "exterior-paint-12_result.webp",
+        "exterior-paint-13_result.webp",
+        "exterior-paint-14_result.webp",
+        "exterior-paint-15_result.webp",
+        "exterior-paint-11_result.webp"
+      ]
+    },
+    {
+      "id": "door-painting",
+      "slug": "door-painting",
+      "shortTitle": "رش ودهان أبواب",
+      "title": "رش ودهان أبواب خشب وحديد",
+      "metaTitle": "رش ودهان أبواب خشب وحديد في الرياض | مقاولات عامة الرياض",
+      "metaDescription": "رش ودهان أبواب خشب وحديد في الرياض بتشطيب ناعم ومقاوم للخدوش والرطوبة للفلل والشقق مع معاينة مجانية وضمان تنفيذ وتركيب.",
+      "heroImage": "door-paint (10)_result.webp",
+      "summary": "تجديد ورش أبواب الخشب والحديد والأبواب الخارجية والداخلية بدهانات نارية ودوكو وألوان مطفي ولمعة بتشطيب متقن.",
+      "details": [
+        "تنظيف وصنفرة الأبواب الخشبية والحديدية ومعالجة الصدأ أو الخدوش.",
+        "تأسيس سيلر ومعجون خشب أو أساس ضد الصدأ للأبواب الحديدية.",
+        "رش متجانس بألوان عصرية (أبيض، رمادي، أسود، خشبي، معتق).",
+        "تغطية المفصلات والأرضيات والجدران المحيطة للحفاظ على نظافة المكان."
+      ],
+      "images": [
+        "door-paint (10)_result.webp",
+        "door-paint (11)_result.webp",
+        "door-paint (1)_result.webp",
+        "door-paint (2)_result.webp",
+        "door-paint (3)_result.webp",
+        "door-paint (4)_result.webp",
+        "door-paint (5)_result.webp",
+        "door-paint (6)_result.webp",
+        "door-paint (7)_result.webp",
+        "door-paint (8)_result.webp"
+      ]
+    },
+    {
+      "id": "epoxy-flooring",
+      "slug": "epoxy-flooring",
+      "shortTitle": "إيبوكسي أرضيات",
+      "title": "تنفيذ إيبوكسي أرضيات حسب الطلب",
+      "metaTitle": "تنفيذ إيبوكسي أرضيات حسب الطلب في الرياض | مقاولات عامة الرياض",
+      "metaDescription": "تنفيذ إيبوكسي أرضيات في الرياض للمواقف والمستودعات والصالات والأحواش حسب الطلب بأعلى متانة ومقاومة للاحتكاك مع ضمان تنفيذ وتركيب.",
+      "heroImage": "epoxy-flooring (6)_result.webp",
+      "summary": "تجهيز وصنفرة الأرضيات الخرسانية وتنفيذ طبقات الإيبوكسي الميتاليك والسادة والعملية حسب الطلب في الرياض.",
+      "details": [
+        "تجهيز السطح بالجلي والتنظيف ومعالجة الفواصل قبل البرايمر.",
+        "تطبيق طبقة البرايمر لتماسك قوي ومستدام مع البلاط أو الصبة.",
+        "تنفيذ إيبوكسي سادة أو ميتاليك أو مقاوم للاحتكاك للمستودعات والكراجات والصالات.",
+        "سهولة التنظيف ومقاومة الرطوبة والزيوت مع ضمان تنفيذ وتركيب."
+      ],
+      "images": [
+        "epoxy-flooring (6)_result.webp",
+        "epoxy-flooring (7)_result.webp",
+        "epoxy-flooring (9)_result.webp",
+        "epoxy-flooring (10)_result.webp",
+        "epoxy-flooring (11)_result.webp",
+        "epoxy-flooring (12)_result.webp",
+        "epoxy-flooring (13)_result.webp",
+        "epoxy-flooring (14)_result.webp",
+        "epoxy-flooring (15)_result.webp",
+        "epoxy-flooring (4)_result.webp"
+      ]
+    },
+    {
+      "id": "wall-tv-decor",
+      "slug": "wall-tv-decor",
+      "shortTitle": "ديكورات شاشات ومجالس",
+      "title": "تركيب ديكورات بأنواعها للشاشات والمجالس والمداخل والغرف حسب الطلب",
+      "metaTitle": "تركيب ديكورات شاشات ومجالس ومداخل وغرف في الرياض | مقاولات عامة الرياض",
+      "metaDescription": "تصميم وتنفيذ ديكورات الشاشات والمجالس وغرف النوم والمداخل وإطارات الفوم في الرياض حسب الطلب وبأعلى جودة مع معاينة مجانية.",
+      "heroImage": "tv-wall-decor-5_result.webp",
+      "summary": "تنفيذ متكامل لديكورات جدران الشاشات والمجالس وغرف النوم والمداخل وإطارات الفوم بتصاميم عصرية تناسب ذوقك.",
+      "details": [
+        "تفصيل وتركيب ديكورات الشاشات المدمجة مع الإضاءة المخفية والرفوف.",
+        "تركيب براويز الفوم والبانوهات للمجالس والصالات والمداخل.",
+        "تنفيذ ديكورات غرف النوم بخلفيات متناسقة مع الألوان والإضاءة.",
+        "إمكانية الدمج مع بديل الرخام وبديل الخشب وبديل الشيبورد حسب الطلب."
+      ],
+      "images": [
+        "tv-wall-decor-5_result.webp",
+        "tv-wall-decor-6_result.webp",
+        "tv-wall-decor-1_result.webp",
+        "tv-wall-decor-2_result.webp",
+        "majlis-decor_result.webp",
+        "bedroom-decor (2)_result.webp",
+        "bedroom-decor (3)_result.webp",
+        "bedroom-decor (4)_result.webp",
+        "bedroom-decor (1).jpeg",
+        "foam-frames-decor-6_result.webp",
+        "foam-frames-decor-1_result.webp",
+        "bdria-decor (5).jpeg",
+        "bdria-decor (1).jpeg"
+      ]
+    },
+    {
+      "id": "gypsum-board",
+      "slug": "gypsum-board",
+      "shortTitle": "أعمال جبس بورد",
+      "title": "تركيب جبس بورد شاشات وجدران وسقف وقواطع",
+      "metaTitle": "تركيب جبس بورد شاشات وجدران وسقف وقواطع في الرياض | مقاولات عامة الرياض",
+      "metaDescription": "معلم تركيب جبس بورد في الرياض للأسقف المستعارة والشاشات والقواطع الجدارية بألواح معتمدة ومقاومة للرطوبة مع ضمان تنفيذ وتركيب.",
+      "heroImage": "gypsum-board (11)_result.webp",
+      "summary": "تصميم وتنفيذ أسقف الجبس بورد المودرن وقواطع الغرف ومكتبات الشاشات بجميع أحياء الرياض بدقة عالية.",
+      "details": [
+        "تركيب أسقف جبس بورد عادي ومقاوم للرطوبة بأعمال شبك حديدي متين.",
+        "تجهيز أماكن الإضاءة المخفية والسبوت لايت والمكيفات المخفية.",
+        "بناء قواطع جدارية لتقسيم المكاتب والغرف بعزل ممتاز وسرعة إنجاز.",
+        "تنفيذ شاشات جبس بورد مع المعجون والصنفرة والدهان النهائي."
+      ],
+      "images": [
+        "gypsum-board (11)_result.webp",
+        "gypsum-board (12)_result.webp",
+        "gypsum (7)_result.webp",
+        "gypsum-board (1)_result.webp",
+        "gypsum-board (10)_result.webp",
+        "gypsum (1)_result.webp",
+        "gypsum (2)_result.webp",
+        "gypsum (3)_result.webp"
+      ]
+    },
+    {
+      "id": "marble-alternative",
+      "slug": "marble-alternative",
+      "shortTitle": "تركيب بديل رخام",
+      "title": "تركيب بديل رخام",
+      "metaTitle": "تركيب بديل رخام في الرياض للمجالس والشاشات والمداخل | مقاولات عامة الرياض",
+      "metaDescription": "تركيب ألواح بديل الرخام في الرياض لخلفيات الشاشات والمداخل والمجالس والمغاسل بتثبيت محكم وفواصل مخفية وضمان تنفيذ وتركيب.",
+      "heroImage": "marble-alternative-2_result_result_result.webp",
+      "summary": "توريد وتركيب ألواح بديل الرخام عالية اللمعان ومقاومة للرطوبة للمجالس والمداخل وخلفيات التلفزيون والمغاسل.",
+      "details": [
+        "قص وتفصيل الألواح بدقة متناهية حول الأفياش والزوايا.",
+        "تثبيت احترافي بمواد لاصقة قوية تضمن ثبات الألواح على المدى الطويل.",
+        "تشكيلة واسعة من العروق الرخامية الفاتحة والداكنة.",
+        "تركيب سريع ونظيف مع دمج استيل ذهبي أو فضي أو بديل خشب."
+      ],
+      "images": [
+        "marble-alternative-2_result_result_result.webp",
+        "marble-alternative-3_result_result_result.webp",
+        "marble-alternative-4_result_result_result.webp",
+        "marble-alternative-5_result_result_result.webp",
+        "marble-alternative-6_result_result_result.webp",
+        "marble-alternative-8_result_result_result.webp",
+        "marble-alternative-11_result_result.webp",
+        "marble-alternative_result_result.webp"
+      ]
+    },
+    {
+      "id": "wood-alternative",
+      "slug": "wood-alternative",
+      "shortTitle": "تركيب بديل خشب",
+      "title": "تركيب بديل خشب",
+      "metaTitle": "تركيب بديل خشب داخلي في الرياض بأفضل الأسعار | مقاولات عامة الرياض",
+      "metaDescription": "فني تركيب بديل خشب في الرياض للجدران والأسقف والشاشات والمداخل بتشطيب متقن ومقاوم للرطوبة مع معاينة مجانية وضمان تنفيذ وتركيب.",
+      "heroImage": "wood-alternative-7_result.webp",
+      "summary": "تركيب شرائح بديل الخشب الداخلي للجدران والمداخل والشاشات والأسقف بمظهر خشبي دافئ ومقاومة ممتازة للرطوبة.",
+      "details": [
+        "تركيب دقيق بأوزان ومستويات مستقيمة باستخدام ميزان الليزر.",
+        "خيارات متعددة من الدرجات الخشبية العصرية والحديثة.",
+        "إمكانية التركيب في الممرات وغرف النوم والصالات وخلفيات الشاشات.",
+        "دمج احترافي مع بديل الرخام والإضاءة الشريطية المخفية."
+      ],
+      "images": [
+        "wood-alternative-7_result.webp",
+        "Wood-Veneer-AlbustanStar.com__result.webp",
+        "wood-alternative-3.webp",
+        "wood-alternative-6.webp",
+        "wood-alternative-4.webp",
+        "wood-alternative-3_result_result.webp",
+        "wood-decor-13.jpeg",
+        "pvc-wood-3-3-300x300_result.webp"
+      ]
+    },
+    {
+      "id": "chipboard-alternative",
+      "slug": "chipboard-alternative",
+      "shortTitle": "تركيب بديل شيبورد",
+      "title": "تركيب بديل شيبورد",
+      "metaTitle": "تركيب بديل شيبورد للجدران والشاشات في الرياض | مقاولات عامة الرياض",
+      "metaDescription": "تركيب ألواح بديل الشيبورد في الرياض للمجالس والمداخل والشاشات والغرف بتشطيب فاخر ومقاوم للخدوش مع ضمان تنفيذ وتركيب.",
+      "heroImage": "chipboard-installation-2_result.webp",
+      "summary": "تنفيذ وتركيب ألواح بديل الشيبورد الحديث للجدران والمداخل والمكاتب والشاشات بفواصل متقنة ومظهر أنيق.",
+      "details": [
+        "تجهيز الجدار والتأكد من استقامته قبل تثبيت ألواح بديل الشيبورد.",
+        "تفصيل الزوايا والأحرف بدقة عالية لإبراز التصميم المودرن.",
+        "مقاوم للرطوبة والاحتكاك وسهل التنظيف لسنوات طويلة.",
+        "تناسق تام مع الإضاءة المخفية وبقية الديكورات الداخلية."
+      ],
+      "images": [
+        "chipboard-installation-2_result.webp",
+        "chipboard-installation-3_result.webp",
+        "chipboard-installation-1_result.webp",
+        "chipboard-alternative (6)_result.webp",
+        "chipboard-alternative (1)_result.webp",
+        "chipboard-alternative (2)_result.webp",
+        "chipboard-alternative (3)_result.webp",
+        "chipboard-alternative (5)_result.webp"
+      ]
+    },
+    {
+      "id": "renovation-finishing",
+      "slug": "renovation-finishing",
+      "shortTitle": "ترميم وتشطيب مباني",
+      "title": "ترميم وتشطيب مباني وشقق وحمامات مع تسليم مفتاح",
+      "metaTitle": "ترميم وتشطيب مباني وشقق وحمامات تسليم مفتاح في الرياض | مقاولات عامة الرياض",
+      "metaDescription": "مقاول ترميم وتشطيب مباني وشقق وحمامات تسليم مفتاح في الرياض وشمال الرياض بإشراف فريق محترف وأسعار منافسة وضمان تنفيذ وتركيب.",
+      "heroImage": "renovation-finishing (1)_result.webp",
+      "summary": "أعمال الترميم الشامل والتشطيب الكامل للفلل والشقق والمباني والحمامات في الرياض من الهدم والتأسيس وحتى تسليم المفتاح.",
+      "details": [
+        "ترميم التشققات ومعالجة الرطوبة وتجديد اللياسة والسباكة والكهرباء.",
+        "تحديث وتجديد الحمامات والمطابخ والأرضيات والأسقف بالكامل.",
+        "تشطيب متكامل يشمل الجبس والدهان والأبواب والديكورات تسليم مفتاح.",
+        "إشراف مباشر والتزام بالميزانية والجدول الزمني ونظافة الموقع."
+      ],
+      "images": [
+        "renovation-finishing (1)_result.webp",
+        "renovation-finishing (2)_result.webp",
+        "renovation-finishing (3)_result.webp",
+        "renovation-finishing (4)_result.webp",
+        "renovation-finishing (7)_result.webp",
+        "renovation-finishing (8)_result.webp"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "هل تقدمون خدمة المعاينة المجانية في الرياض قبل بدء العمل؟",
+      "answer": "نعم، نقدم معاينة مجانية داخل مدينة الرياض وأحياء شمال الرياض لتحديد القياسات بدقة وتقديم عرض السعر المناسب قبل الاتفاق على التنفيذ."
+    },
+    {
+      "question": "هل يشمل العمل ضماناً على التنفيذ والتركيب؟",
+      "answer": "نعم، جميع أعمالنا في الدهانات والديكورات والجبس بورد والإيبوكسي والترميم تشمل ضمان تنفيذ وتركيب لضمان رضا العميل وجودة النتيجة."
+    },
+    {
+      "question": "ما هي الأحياء التي تغطونها في مدينة الرياض؟",
+      "answer": "نغطي جميع أحياء الرياض مع اهتمام خاص وتواجد مستمر في أحياء شمال الرياض مثل النرجس والياسمين والملقا وحطين والعارض والقيروان والصحافة وغيرها."
+    },
+    {
+      "question": "هل يمكن تنفيذ الديكورات مثل بديل الرخام وبديل الخشب وبديل الشيبورد حسب الطلب؟",
+      "answer": "نعم، ننفذ الديكورات للشاشات والمجالس والمداخل وغرف النوم حسب طلب العميل ومقاسات الجدار، مع إمكانية الدمج بين بديل الرخام وبديل الخشب والفوم والجبس بورد."
+    },
+    {
+      "question": "كيف تحافظون على نظافة المكان أثناء تنفيذ الدهانات والترميم؟",
+      "answer": "نحرص قبل بدء العمل على تغطية الأرضيات والأثاث والأبواب والنوافذ بعناية، ثم ننظف موقع العمل بعد الانتهاء لتسليم المكان جاهزاً للاستخدام."
+    },
+    {
+      "question": "هل توفرون خدمة ترميم وتشطيب الشقق والحمامات بنظام تسليم مفتاح؟",
+      "answer": "نعم، لدينا فريق عمل محترف ينفذ أعمال الترميم والتشطيب الكاملة للمباني والشقق والحمامات من التأسيس وحتى تسليم المفتاح بدقة في المواعيد."
+    },
+    {
+      "question": "كيف يتم تحديد تكلفة البوية أو الجبس بورد أو الديكورات؟",
+      "answer": "يتم تحديد التكلفة بناءً على المساحة الفعلية وحالة الجدران ونوع المواد والتصميم المطلوب بعد المعاينة المجانية، مع تقديم أسعار منافسة وواضحة."
+    }
+  ]
+}
