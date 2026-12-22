@@ -1,0 +1,13 @@
+{
+  "name": "contracting-execution-riyadh",
+  "version": "1.0.0",
+  "description": "موقع تنفيذ أعمال الدهانات والديكورات والترميم والمقاولات العامة في الرياض",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.js",
+    "preview": "npx --yes serve dist -l 4173"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
